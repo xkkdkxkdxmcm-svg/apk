@@ -1,0 +1,6 @@
+{
+  "appId": "com.cekicle.tirman",
+  "appName": "Cekicle Tirman",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
